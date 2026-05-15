@@ -1,0 +1,41 @@
+# Secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Runtime artifacts
+*.log
+Polytech_details_data_*.json
+Polytech_data.json
+Polytech_data.csv
+Polytech_data.xlsx
+Polytech_up_sample.json
+pre_Polytech_data_sample.json
+Extracted_urls.json
+Remaining_urls.json
+urls_2000_*.json
+urls_2024.json
+test.json
+test.html
+test_raw.json
+withoutlogin.html
+raw.txt
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data folders (excluded from repo)
+/Data Polytech/
+/PolyTech_07_10_2025/
+/Polytech_data/
+/Polytech_automation/
